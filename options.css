@@ -1,0 +1,8 @@
+body { margin: 0; padding: 32px; color: #202124; font: 15px/1.5 system-ui, sans-serif; }
+main { max-width: 520px; margin: auto; }
+h1 { font-size: 24px; }
+label { display: block; margin: 18px 0 6px; font-weight: 600; }
+input { box-sizing: border-box; width: 100%; padding: 10px; border: 1px solid #bbb; border-radius: 6px; font: inherit; }
+button { margin-top: 20px; padding: 10px 16px; border: 0; border-radius: 6px; color: white; background: #00a88f; font: inherit; cursor: pointer; }
+#status { margin-top: 12px; }
+.note { margin-top: 28px; color: #5f6368; font-size: 13px; }

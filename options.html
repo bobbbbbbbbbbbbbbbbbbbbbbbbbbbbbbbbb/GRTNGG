@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Grammatik Solve settings</title><link rel="stylesheet" href="options.css"></head>
+<body>
+  <main>
+    <h1>Grammatik Solve</h1>
+    <p>Enter an OpenAI API key. It is stored locally in this browser and used only when you click Solve.</p>
+    <label for="apiKey">OpenAI API key</label>
+    <input id="apiKey" type="password" autocomplete="off" placeholder="sk-…">
+    <label for="model">Model</label>
+    <input id="model" value="gpt-4o-mini">
+    <button id="save">Save settings</button>
+    <div id="status" role="status"></div>
+    <p class="note">The exercise text and nearby instructions are sent to the OpenAI API when you use Solve. Check your school’s rules before using AI on assigned work.</p>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

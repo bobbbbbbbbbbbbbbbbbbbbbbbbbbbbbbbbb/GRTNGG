@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Grammatik Solve",
+  "version": "1.0.0",
+  "description": "Analyze a visible grammar exercise and fill its answer fields.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://grammatik.dk/*", "https://www.grammatik.dk/*", "https://grammatip.com/*", "https://www.grammatip.com/*", "https://api.openai.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://grammatik.dk/*", "https://www.grammatik.dk/*", "https://grammatip.com/*", "https://www.grammatip.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html"
+}
